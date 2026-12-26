@@ -1,0 +1,17 @@
+name: manufactor
+type: remote
+meta:
+  category: productivity
+  tags:
+    - manufacturing
+    - fabrication
+    - blueprint
+    - preflight
+    - remote
+about:
+  title: Manufactor
+  description: "Blueprint preflight for fab shops: 83 print checks with quoted evidence, blockers, clarification questions, quotability verdict before pricing. Never approves."
+  icon: https://manufactor.primordialorigin.com/favicon.ico
+remote:
+  transport_type: streamable-http
+  url: https://manufactor.primordialorigin.com/api/v1/mcp/samples
